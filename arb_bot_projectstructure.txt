@@ -1,0 +1,21 @@
+arb_bot_m/
+├── __init__.py
+├── main.py
+├── config.py
+├── async_logger.py
+├── websocket_manager.py
+├── protobuf_decoder.py
+├── order_book_cache.py
+├── strategy_engine.py
+├── trade_executor.py
+├── mexc_api_client.py
+├── profit_transfer_manager.py
+├── trade_event_schema.py
+├── metrics_collector.py
+├── health_check.py
+├── generated/                     # protobuf compiled files (to be created)
+│   └── (PublicBookTickerV3Api_pb2.py)
+├── proto/                         # original .proto files (optional)
+├── trade_logs/                    # runtime CSV logs
+├── logs/                          # JSON logs (optional)
+└── .env
